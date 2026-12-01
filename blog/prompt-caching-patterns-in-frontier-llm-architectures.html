@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prompt caching patterns in frontier LLM architectures</title>
+<meta name="description" content="Cut LLM API costs by up to 90% and reduce Time-to-First-Token using prefix prompt caching, KV-cache reuse, and stable prompt ordering.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=10">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8829216905817441"
+     crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-8829216905817441">
+<script>try{if(sessionStorage.getItem("booted"))document.documentElement.classList.add("seen","booted")}catch(e){}</script>
+<!--seo-->
+<link rel="canonical" href="https://www.dhruvboghani.com/blog/prompt-caching-patterns-in-frontier-llm-architectures.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dhruv Boghani">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#ECEBE6">
+<meta property="og:site_name" content="Dhruv Boghani">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Prompt caching patterns in frontier LLM architectures">
+<meta property="og:description" content="Cut LLM API costs by up to 90% and reduce Time-to-First-Token using prefix prompt caching, KV-cache reuse, and stable prompt ordering.">
+<meta property="og:url" content="https://www.dhruvboghani.com/blog/prompt-caching-patterns-in-frontier-llm-architectures.html">
+<meta property="og:image" content="https://www.dhruvboghani.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dhruv Boghani, AI/ML, data and full-stack engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prompt caching patterns in frontier LLM architectures">
+<meta name="twitter:description" content="Cut LLM API costs by up to 90% and reduce Time-to-First-Token using prefix prompt caching, KV-cache reuse, and stable prompt ordering.">
+<meta name="twitter:image" content="https://www.dhruvboghani.com/assets/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Prompt caching patterns in frontier LLM architectures", "description": "Cut LLM API costs by up to 90% and reduce Time-to-First-Token using prefix prompt caching, KV-cache reuse, and stable prompt ordering.", "image": "https://www.dhruvboghani.com/assets/og-image.png", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Person", "@id": "https://www.dhruvboghani.com/#person", "name": "Dhruv Boghani", "url": "https://www.dhruvboghani.com/"}, "publisher": {"@type": "Person", "@id": "https://www.dhruvboghani.com/#person", "name": "Dhruv Boghani", "url": "https://www.dhruvboghani.com/"}, "mainEntityOfPage": "https://www.dhruvboghani.com/blog/prompt-caching-patterns-in-frontier-llm-architectures.html", "inLanguage": "en", "keywords": "llm, prompt-caching, cost-optimization", "articleSection": "llm", "wordCount": 515, "timeRequired": "PT3M", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ph1", ".post > p:first-of-type", ".post > h2:first-of-type"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.dhruvboghani.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.dhruvboghani.com/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Prompt caching patterns in frontier LLM architectures", "item": "https://www.dhruvboghani.com/blog/prompt-caching-patterns-in-frontier-llm-architectures.html"}]}]}</script>
+<!--/seo-->
+</head><body>
+<div id="boot" role="status" aria-live="polite" aria-label="Loading"><div class="boot-card"><p class="m u"><i class="dot"></i>Systems coming online</p><p class="boot-nm" aria-hidden="true"><span>Dhruv</span> <span>Boghani</span></p><div class="boot-track" aria-hidden="true"><i id="boot-fill"></i></div><p class="m u boot-stat"><span>Load</span><span><span id="boot-n">000</span>%</span></p></div></div>
+<div id="bar"></div>
+<aside class="prodbar" aria-label="My products"><span class="prodbar-l"><i class="dot"></i>My products</span><a href="https://grahavani.dhruvboghani.com/" target="_blank" rel="noopener"><b>Grahavani</b><span>Vedic astrology in 6 Indian languages</span><em>&nearr;</em></a><a href="https://pulsewire.dhruvboghani.com/" target="_blank" rel="noopener"><b>PulseWire</b><span>Real-time news &amp; market intelligence</span><em>&nearr;</em></a><a href="https://rankdesk.dhruvboghani.com/" target="_blank" rel="noopener"><b>Rankdesk</b><span>Free SEO audit and toolkit</span><em>&nearr;</em></a></aside>
+<div class="app">
+<aside class="sb"><b><a href="/">Dhruv<br>Boghani</a></b><nav class="m u" id="nav" aria-label="Main"><a href="/"><span>Home</span><span>01</span></a><a href="../voice-avatar.html"><span>Sales avatar</span><span>02</span></a><a href="../admin-assistant.html"><span>Admin assistant</span><span>03</span></a><a href="../pipeline.html"><span>Pipeline</span><span>04</span></a><a href="../invoice-ai.html"><span>Invoice AI</span><span>05</span></a><a href="../voice-agent.html"><span>Voice agent</span><span>06</span></a><a href="../work.html"><span>Work & stack</span><span>07</span></a><a href="../blog.html" class="on" aria-current="page"><span>Blog</span><span>08</span></a><a href="../faq.html"><span>FAQ</span><span>09</span></a><a href="../experience.html"><span>Experience</span><span>10</span></a><a href="../contact.html"><span>Contact</span><span>11</span></a><div class="navprod"><span class="m u">My products</span><a href="https://grahavani.dhruvboghani.com/" target="_blank" rel="noopener"><span>Grahavani</span><span>&nearr;</span></a><a href="https://pulsewire.dhruvboghani.com/" target="_blank" rel="noopener"><span>PulseWire</span><span>&nearr;</span></a><a href="https://rankdesk.dhruvboghani.com/" target="_blank" rel="noopener"><span>Rankdesk</span><span>&nearr;</span></a></div></nav><div class="st m"><span><i class="dot"></i>All systems live</span><span style="color:var(--mute)">uptime <b id="up">00:00</b></span><span style="color:var(--mute)">open to AI / data work</span></div></aside>
+<main>
+<section class="rv in"><p class="m u"><a href="../blog.html">&larr; All posts</a></p><h1 class="ph1">Prompt caching patterns in frontier LLM architectures</h1><p class="m u meta">2026-12-01 / 3 min read / llm, prompt-caching, cost-optimization</p><article class="post"><p>Modern AI agents, coding assistants, and RAG applications send massive prompts on every turn—often repeating thousands of tokens of system instructions, tool schemas, and retrieved documentation across consecutive API calls. Recomputing the prefill attention keys and values (KV cache) for that identical prefix on every request wastes both money and Time-to-First-Token (TTFT).</p>
+<p><strong>Prompt caching</strong> solves this by persisting the computed KV-cache state of static prompt prefixes across requests—cutting input token costs by 50%–90% and slashing prefill latency.</p>
+<h2>How prefix prompt caching works</h2>
+<p>Both frontier API providers (Anthropic, OpenAI, Google Gemini) and self-hosted engines (vLLM Automatic Prefix Caching, SGLang RadixAttention) rely on <strong>exact prefix matching</strong>:</p>
+<p>1. <strong>Hash-based block lookup:</strong> The prompt is split into fixed token blocks (e.g., 16 or 64 tokens per block) or matched via a radix tree. 2. <strong>Cache hit on matching prefix:</strong> As long as the leading tokens match byte-for-byte with a recently processed request, the engine loads the cached KV tensors instead of running prefill compute from scratch. 3. <strong>Cache miss on divergence:</strong> The moment <strong>even one token</strong> changes (for example, a timestamp injected at the top of a system prompt), every subsequent block in the prompt misses the cache and must be recomputed.</p>
+<pre><code>[ System Prompt ] + [ Tool Schemas ] + [ Static Docs ] + [ User Query ]
+|&lt;-------------- Cached Prefix (90% cheaper, ~0ms prefill) -------------&gt;|  |&lt;-- Computed --&gt;|</code></pre>
+<h2>Designing cache-friendly prompt layouts</h2>
+<p>Getting high cache hit rates requires structuring prompts strictly from <strong>most static</strong> to <strong>most dynamic</strong>:</p>
+<ul>
+<li><strong>Never put volatile variables at the top:</strong> Injecting <code>Current time: 2026-12-01 16:59:02</code> or a random <code>request_id</code> in line 1 of your system prompt invalidates the entire cache on every call. Move timestamps and user-specific metadata to the end of the prompt.</li>
+<li><strong>Keep tool definitions deterministic:</strong> Sort JSON tool schemas and enum lists alphabetically so serialization order never fluctuates between deployments.</li>
+<li><strong>Append-only conversation history:</strong> In multi-turn agents, append new tool results and assistant messages to the end of the <code>messages</code> array rather than rewriting or summarizing earlier turns on every step.</li>
+<li><strong>Group shared knowledge bases:</strong> In multi-tenant RAG or document QA, place shared policy manuals or codebase context before per-user instructions.</li>
+</ul>
+<pre><code># Cache-friendly message ordering (static prefix first, dynamic tail last)
+messages = [
+    {
+        "role": "system",
+        "content": [
+            {
+                "type": "text",
+                "text": STATIC_SYSTEM_INSTRUCTIONS + TOOL_DOCUMENTATION,
+                "cache_control": {"type": "ephemeral"},  # Explicit breakpoint
+            }
+        ],
+    },
+    # Append-only conversation turns stay stable across agent loops
+    *conversation_history,
+    {
+        "role": "user",
+        "content": f"[Timestamp: {now_iso}]\n{latest_user_query}",
+    },
+]</code></pre>
+<h2>Prompt caching vs semantic caching</h2>
+<p>Teams often confuse these two complementary layers:</p>
+<ul>
+<li><strong>Semantic caching</strong> (using vector similarity on user queries) returns an entire saved response when two users ask nearly identical questions.</li>
+<li><strong>Prompt caching</strong> operates inside the model's KV cache on shared <strong>prefixes</strong>, even when every user query at the end is completely unique—making it ideal for multi-turn agents and long-context workflows.</li>
+</ul>
+<h2>Takeaway</h2>
+<p>Prompt caching is one of the highest-ROI optimizations in production LLM engineering. By enforcing strict static-to-dynamic prompt ordering, keeping tool schemas deterministic, and preserving append-only agent histories, you cut prefill latency and reduce token spend without changing model quality.</p></article><p class="m u meta" style="margin-top:30px">Need help with AI, LLM or data engineering? <a href="../contact.html"><b>Get in touch</b></a></p></section><a class="nx pn" href="../blog.html"><span class="m u">More</span><b>All posts &rarr;</b></a>
+<footer class="m u">Designed and engineered by Dhruv Boghani / 2026 / Ahmedabad, Gujarat, India</footer>
+</main></div>
+<script src="../assets/common.js?v=7"></script></body></html>

@@ -1,8 +1,4 @@
 # One topic per line. The next line is used each day. Add more any time.
-Continuous evaluation of RAG systems in production
-Speculative decoding for ultra-low latency LLM generation
-Nessie catalog versioning and zero-copy branching
-Prompt caching patterns in frontier LLM architectures
 Stateful stream joins in Apache Flink
 Multimodal document understanding: Vision-Language Models vs OCR
 Zero-downtime database migrations with Debezium and Kafka

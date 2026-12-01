@@ -63,7 +63,31 @@ A: Send an email or WhatsApp message through the Contact page with a short descr
 ### Q: Where are you based?
 A: I am based in Ahmedabad, Gujarat, India.
 
-## Technical Articles & Guides (56 Published)
+## Technical Articles & Guides (60 Published)
+### Prompt caching patterns in frontier LLM architectures
+- URL: https://www.dhruvboghani.com/blog/prompt-caching-patterns-in-frontier-llm-architectures.html
+- Date: 2026-12-01
+- Description: Cut LLM API costs by up to 90% and reduce Time-to-First-Token using prefix prompt caching, KV-cache reuse, and stable prompt ordering.
+- Keywords: llm, prompt-caching, cost-optimization
+
+### Nessie catalog versioning and zero-copy branching
+- URL: https://www.dhruvboghani.com/blog/nessie-catalog-versioning-and-zero-copy-branching.html
+- Date: 2026-11-30
+- Description: How Project Nessie brings Git-like branches, tags, and multi-table atomic commits to Apache Iceberg data lakehouses without copying data.
+- Keywords: lakehouse, iceberg, data-engineering
+
+### Speculative decoding for ultra-low latency LLM generation
+- URL: https://www.dhruvboghani.com/blog/speculative-decoding-for-ultra-low-latency-llm-generation.html
+- Date: 2026-11-29
+- Description: How speculative decoding cuts LLM generation latency by 2x to 3x without altering output quality using draft models and parallel token verification.
+- Keywords: llm-serving, inference, latency
+
+### Continuous evaluation of RAG systems in production
+- URL: https://www.dhruvboghani.com/blog/continuous-evaluation-of-rag-systems-in-production.html
+- Date: 2026-11-28
+- Description: How to build automated, continuous evaluation pipelines for production RAG systems using LLM-as-a-judge, retrieval metrics, and drift alerts.
+- Keywords: rag, evaluation, llmops
+
 ### Voice cloning and neural audio codec architectures
 - URL: https://www.dhruvboghani.com/blog/voice-cloning-and-neural-audio-codec-architectures.html
 - Date: 2026-11-27

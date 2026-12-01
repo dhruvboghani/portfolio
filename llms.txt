@@ -30,7 +30,11 @@
 - [Invoice AI Intelligence](https://www.dhruvboghani.com/invoice-ai.html): Document AI parsing, matching, and anomaly detection.
 - [Voice AI Calling Bot](https://www.dhruvboghani.com/voice-agent.html): Sub-500ms conversational phone agent for inbound/outbound calls.
 
-## Engineering Blog Directory (56 Guides)
+## Engineering Blog Directory (60 Guides)
+- [Prompt caching patterns in frontier LLM architectures](https://www.dhruvboghani.com/blog/prompt-caching-patterns-in-frontier-llm-architectures.html): Cut LLM API costs by up to 90% and reduce Time-to-First-Token using prefix prompt caching, KV-cache reuse, and stable prompt ordering. (2026-12-01)
+- [Nessie catalog versioning and zero-copy branching](https://www.dhruvboghani.com/blog/nessie-catalog-versioning-and-zero-copy-branching.html): How Project Nessie brings Git-like branches, tags, and multi-table atomic commits to Apache Iceberg data lakehouses without copying data. (2026-11-30)
+- [Speculative decoding for ultra-low latency LLM generation](https://www.dhruvboghani.com/blog/speculative-decoding-for-ultra-low-latency-llm-generation.html): How speculative decoding cuts LLM generation latency by 2x to 3x without altering output quality using draft models and parallel token verification. (2026-11-29)
+- [Continuous evaluation of RAG systems in production](https://www.dhruvboghani.com/blog/continuous-evaluation-of-rag-systems-in-production.html): How to build automated, continuous evaluation pipelines for production RAG systems using LLM-as-a-judge, retrieval metrics, and drift alerts. (2026-11-28)
 - [Voice cloning and neural audio codec architectures](https://www.dhruvboghani.com/blog/voice-cloning-and-neural-audio-codec-architectures.html): How modern neural audio codecs and zero-shot voice cloning models work: Residual Vector Quantization (RVQ), discrete audio tokens, and streaming synthesis. (2026-11-27)
 - [Delta Lake vs Apache Iceberg: choosing a table format](https://www.dhruvboghani.com/blog/delta-lake-vs-apache-iceberg-choosing-a-table-format.html): Practical comparison of Delta Lake and Apache Iceberg for data lakehouses: metadata architecture, engine support, and partition evolution. (2026-11-26)
 - [Dynamic batching for high-throughput LLM serving](https://www.dhruvboghani.com/blog/dynamic-batching-for-high-throughput-llm-serving.html): How continuous and dynamic batching boost GPU utilization in LLM inference via iteration-level scheduling and prefill-decode tuning. (2026-11-25)
