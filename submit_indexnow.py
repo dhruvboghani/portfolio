@@ -18,9 +18,14 @@ KEY_LOCATION = f"{SITE_URL}/{KEY}.txt"
 
 def get_urls_from_sitemap():
     sitemap_path = os.path.join(ROOT, 'sitemap.xml')
-    if not os.path.exists(sitemap_path):
-        return [SITE_URL + '/']
-    content = open(sitemap_path, encoding='utf-8').read()
+    if os.path.exists(sitemap_path):
+        content = open(sitemap_path, encoding='utf-8').read()
+    else:
+        try:
+            with urllib.request.urlopen(f'{SITE_URL}/sitemap.xml', timeout=15) as r:
+                content = r.read().decode('utf-8', 'replace')
+        except Exception:
+            return [SITE_URL + '/']
     urls = re.findall(r'<loc>(.*?)</loc>', content)
     return urls or [SITE_URL + '/']
 

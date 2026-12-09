@@ -107,6 +107,18 @@ app.get('/llms.txt', async (req, res, next) => {
     }
 });
 
+app.get('/llms-full.txt', async (req, res, next) => {
+    try {
+        const posts = await blogSsr.fetchPublishedPosts();
+        if (!posts) return next();
+        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        return res.type('text/plain; charset=utf-8').send(blogSsr.renderLlmsFullTxt(posts));
+    } catch (err) {
+        console.error('Dynamic llms-full.txt error:', err.message);
+        return next();
+    }
+});
+
 app.use(express.static(__dirname)); // Serve static files (css, js, images)
 
 // Initialize JSON file if it doesn't exist (Only locally)
