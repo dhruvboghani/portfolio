@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agentic tool calling with OpenAPI specs and validation</title>
+<meta name="description" content="How to connect AI agents to real enterprise APIs safely using OpenAPI specs, strict JSON Schema validation, and RBAC permission guards.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=10">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8829216905817441"
+     crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-8829216905817441">
+<script>try{if(sessionStorage.getItem("booted"))document.documentElement.classList.add("seen","booted")}catch(e){}</script>
+<!--seo-->
+<link rel="canonical" href="https://www.dhruvboghani.com/blog/agentic-tool-calling-with-openapi-specs-and-validation.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dhruv Boghani">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#ECEBE6">
+<meta property="og:site_name" content="Dhruv Boghani">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Agentic tool calling with OpenAPI specs and validation">
+<meta property="og:description" content="How to connect AI agents to real enterprise APIs safely using OpenAPI specs, strict JSON Schema validation, and RBAC permission guards.">
+<meta property="og:url" content="https://www.dhruvboghani.com/blog/agentic-tool-calling-with-openapi-specs-and-validation.html">
+<meta property="og:image" content="https://www.dhruvboghani.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dhruv Boghani, AI/ML, data and full-stack engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Agentic tool calling with OpenAPI specs and validation">
+<meta name="twitter:description" content="How to connect AI agents to real enterprise APIs safely using OpenAPI specs, strict JSON Schema validation, and RBAC permission guards.">
+<meta name="twitter:image" content="https://www.dhruvboghani.com/assets/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Agentic tool calling with OpenAPI specs and validation", "description": "How to connect AI agents to real enterprise APIs safely using OpenAPI specs, strict JSON Schema validation, and RBAC permission guards.", "image": "https://www.dhruvboghani.com/assets/og-image.png", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Person", "@id": "https://www.dhruvboghani.com/#person", "name": "Dhruv Boghani", "url": "https://www.dhruvboghani.com/"}, "publisher": {"@type": "Person", "@id": "https://www.dhruvboghani.com/#person", "name": "Dhruv Boghani", "url": "https://www.dhruvboghani.com/"}, "mainEntityOfPage": "https://www.dhruvboghani.com/blog/agentic-tool-calling-with-openapi-specs-and-validation.html", "inLanguage": "en", "keywords": "ai-agents, openapi, tool-calling", "articleSection": "ai-agents", "wordCount": 372, "timeRequired": "PT2M", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ph1", ".post > p:first-of-type", ".post > h2:first-of-type"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.dhruvboghani.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.dhruvboghani.com/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Agentic tool calling with OpenAPI specs and validation", "item": "https://www.dhruvboghani.com/blog/agentic-tool-calling-with-openapi-specs-and-validation.html"}]}]}</script>
+<!--/seo-->
+</head><body>
+<div id="boot" role="status" aria-live="polite" aria-label="Loading"><div class="boot-card"><p class="m u"><i class="dot"></i>Systems coming online</p><p class="boot-nm" aria-hidden="true"><span>Dhruv</span> <span>Boghani</span></p><div class="boot-track" aria-hidden="true"><i id="boot-fill"></i></div><p class="m u boot-stat"><span>Load</span><span><span id="boot-n">000</span>%</span></p></div></div>
+<div id="bar"></div>
+<aside class="prodbar" aria-label="My products"><span class="prodbar-l"><i class="dot"></i>My products</span><a href="https://grahavani.dhruvboghani.com/" target="_blank" rel="noopener"><b>Grahavani</b><span>Vedic astrology in 6 Indian languages</span><em>&nearr;</em></a><a href="https://pulsewire.dhruvboghani.com/" target="_blank" rel="noopener"><b>PulseWire</b><span>Real-time news &amp; market intelligence</span><em>&nearr;</em></a><a href="https://sathi.dhruvboghani.com/" target="_blank" rel="noopener"><b>Sathi</b><span>Daily India desk: gold, fuel, schemes</span><em>&nearr;</em></a></aside>
+<div class="app">
+<aside class="sb"><b><a href="/">Dhruv<br>Boghani</a></b><nav class="m u" id="nav" aria-label="Main"><a href="/"><span>Home</span><span>01</span></a><a href="../voice-avatar.html"><span>Sales avatar</span><span>02</span></a><a href="../admin-assistant.html"><span>Admin assistant</span><span>03</span></a><a href="../pipeline.html"><span>Pipeline</span><span>04</span></a><a href="../invoice-ai.html"><span>Invoice AI</span><span>05</span></a><a href="../voice-agent.html"><span>Voice agent</span><span>06</span></a><a href="../work.html"><span>Work & stack</span><span>07</span></a><a href="../blog.html" class="on" aria-current="page"><span>Blog</span><span>08</span></a><a href="../faq.html"><span>FAQ</span><span>09</span></a><a href="../experience.html"><span>Experience</span><span>10</span></a><a href="../contact.html"><span>Contact</span><span>11</span></a><div class="navprod"><span class="m u">My products</span><a href="https://grahavani.dhruvboghani.com/" target="_blank" rel="noopener"><span>Grahavani</span><span>&nearr;</span></a><a href="https://pulsewire.dhruvboghani.com/" target="_blank" rel="noopener"><span>PulseWire</span><span>&nearr;</span></a><a href="https://sathi.dhruvboghani.com/" target="_blank" rel="noopener"><span>Sathi</span><span>&nearr;</span></a></div></nav><div class="st m"><span><i class="dot"></i>All systems live</span><span style="color:var(--mute)">uptime <b id="up">00:00</b></span><span style="color:var(--mute)">open to AI / data work</span></div></aside>
+<main>
+<section class="rv in"><p class="m u"><a href="../blog.html">&larr; All posts</a></p><h1 class="ph1">Agentic tool calling with OpenAPI specs and validation</h1><p class="m u meta">2026-12-05 / 2 min read / ai-agents, openapi, tool-calling</p><article class="post"><p>An AI agent becomes genuinely useful when it stops merely answering questions and starts executing real actions—fetching an invoice, updating a CRM deal stage, or scheduling a service appointment. Yet hand-writing dozens of brittle tool wrappers duplicates documentation and invites malformed parameters.</p>
+<p>Generating agent tools directly from <strong>OpenAPI specifications</strong> paired with <strong>strict runtime validation</strong> gives agents accurate contracts while protecting backend APIs from hallucinated payloads.</p>
+<h2>Turning OpenAPI specs into clean LLM tools</h2>
+<p>Raw OpenAPI files are often too verbose for an LLM context window—filled with internal headers, pagination boilerplate, and deeply nested <code>$ref</code> objects. A thin compiler step makes them agent-ready:</p>
+<ul>
+<li><strong>Filter to safe endpoints:</strong> Expose only explicitly allowlisted <code>operationId</code> routes (for instance, <code>get_invoice</code> and <code>create_ticket</code>, never bulk <code>DELETE</code> admin endpoints).</li>
+<li><strong>Dereference and flatten schemas:</strong> Resolve <code>$ref</code> pointers into clean, self-contained JSON Schemas with clear <code>description</code> strings so the model knows exact parameter formats (like <code>YYYY-MM-DD</code> dates or enum values).</li>
+<li><strong>Separate read vs write tools:</strong> Tag mutating endpoints (<code>POST</code>, <code>PUT</code>, <code>PATCH</code>) so the agent runtime can enforce confirmation prompts before executing state changes.</li>
+</ul>
+<pre><code>from pydantic import BaseModel, Field, ValidationError
+
+class CreateQuoteInput(BaseModel):
+    customer_id: str = Field(pattern=r"^CUST-[0-9]{5}$")
+    currency: str = Field(pattern=r"^(INR|USD|EUR)$")
+    discount_pct: float = Field(ge=0.0, le=20.0)
+
+def execute_tool(raw_args: dict, user_role: str):
+    if user_role not in {"sales_rep", "admin"}:
+        return {"error": "Permission denied for quote creation."}
+    try:
+        validated = CreateQuoteInput(**raw_args)
+    except ValidationError as err:
+        # Return structured validation feedback so the LLM can self-correct
+        return {"error": "Invalid parameters", "details": err.errors()}
+    return erp_client.create_quote(validated.model_dump())</code></pre>
+<h2>Defense-in-depth validation at execution time</h2>
+<p>Never trust an LLM's JSON output blindly, even with structured decoding enabled:</p>
+<ul>
+<li><strong>Re-validate with Pydantic/JSON Schema:</strong> Enforce numeric bounds, regex patterns, and enum constraints before touching any downstream service.</li>
+<li><strong>Return actionable errors:</strong> When validation fails, send the exact field error back to the agent as a tool response—frontier models self-correct immediately on the next turn.</li>
+<li><strong>Enforce user-scoped auth:</strong> Pass the authenticated caller's OAuth token or RBAC role into every tool call so the agent can never access records outside the user's tenant or permission scope.</li>
+</ul>
+<h2>Takeaway</h2>
+<p>OpenAPI specs provide a single source of truth for both backend services and AI agent tool definitions. By curating safe endpoints, validating arguments strictly at runtime, and enforcing user-level authorization, teams ship reliable tool-calling agents without opening security gaps.</p></article><p class="m u meta" style="margin-top:30px">Need help with AI, LLM or data engineering? <a href="../contact.html"><b>Get in touch</b></a></p></section><a class="nx pn" href="../blog.html"><span class="m u">More</span><b>All posts &rarr;</b></a>
+<footer class="m u">Designed and engineered by Dhruv Boghani / 2026 / Ahmedabad, Gujarat, India</footer>
+</main></div>
+<script src="../assets/common.js?v=7"></script></body></html>

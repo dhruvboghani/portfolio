@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Real-time voice barge-in detection and turn-taking in WebRTC</title>
+<meta name="description" content="Build natural, interruptible voice AI agents over WebRTC using Silero VAD, echo cancellation, and semantic turn-taking detection.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=10">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8829216905817441"
+     crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-8829216905817441">
+<script>try{if(sessionStorage.getItem("booted"))document.documentElement.classList.add("seen","booted")}catch(e){}</script>
+<!--seo-->
+<link rel="canonical" href="https://www.dhruvboghani.com/blog/real-time-voice-barge-in-detection-and-turn-taking-in-webrtc.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dhruv Boghani">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#ECEBE6">
+<meta property="og:site_name" content="Dhruv Boghani">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Real-time voice barge-in detection and turn-taking in WebRTC">
+<meta property="og:description" content="Build natural, interruptible voice AI agents over WebRTC using Silero VAD, echo cancellation, and semantic turn-taking detection.">
+<meta property="og:url" content="https://www.dhruvboghani.com/blog/real-time-voice-barge-in-detection-and-turn-taking-in-webrtc.html">
+<meta property="og:image" content="https://www.dhruvboghani.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dhruv Boghani, AI/ML, data and full-stack engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Real-time voice barge-in detection and turn-taking in WebRTC">
+<meta name="twitter:description" content="Build natural, interruptible voice AI agents over WebRTC using Silero VAD, echo cancellation, and semantic turn-taking detection.">
+<meta name="twitter:image" content="https://www.dhruvboghani.com/assets/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Real-time voice barge-in detection and turn-taking in WebRTC", "description": "Build natural, interruptible voice AI agents over WebRTC using Silero VAD, echo cancellation, and semantic turn-taking detection.", "image": "https://www.dhruvboghani.com/assets/og-image.png", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Person", "@id": "https://www.dhruvboghani.com/#person", "name": "Dhruv Boghani", "url": "https://www.dhruvboghani.com/"}, "publisher": {"@type": "Person", "@id": "https://www.dhruvboghani.com/#person", "name": "Dhruv Boghani", "url": "https://www.dhruvboghani.com/"}, "mainEntityOfPage": "https://www.dhruvboghani.com/blog/real-time-voice-barge-in-detection-and-turn-taking-in-webrtc.html", "inLanguage": "en", "keywords": "voice-ai, webrtc, real-time", "articleSection": "voice-ai", "wordCount": 365, "timeRequired": "PT2M", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ph1", ".post > p:first-of-type", ".post > h2:first-of-type"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.dhruvboghani.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.dhruvboghani.com/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Real-time voice barge-in detection and turn-taking in WebRTC", "item": "https://www.dhruvboghani.com/blog/real-time-voice-barge-in-detection-and-turn-taking-in-webrtc.html"}]}]}</script>
+<!--/seo-->
+</head><body>
+<div id="boot" role="status" aria-live="polite" aria-label="Loading"><div class="boot-card"><p class="m u"><i class="dot"></i>Systems coming online</p><p class="boot-nm" aria-hidden="true"><span>Dhruv</span> <span>Boghani</span></p><div class="boot-track" aria-hidden="true"><i id="boot-fill"></i></div><p class="m u boot-stat"><span>Load</span><span><span id="boot-n">000</span>%</span></p></div></div>
+<div id="bar"></div>
+<aside class="prodbar" aria-label="My products"><span class="prodbar-l"><i class="dot"></i>My products</span><a href="https://grahavani.dhruvboghani.com/" target="_blank" rel="noopener"><b>Grahavani</b><span>Vedic astrology in 6 Indian languages</span><em>&nearr;</em></a><a href="https://pulsewire.dhruvboghani.com/" target="_blank" rel="noopener"><b>PulseWire</b><span>Real-time news &amp; market intelligence</span><em>&nearr;</em></a><a href="https://sathi.dhruvboghani.com/" target="_blank" rel="noopener"><b>Sathi</b><span>Daily India desk: gold, fuel, schemes</span><em>&nearr;</em></a></aside>
+<div class="app">
+<aside class="sb"><b><a href="/">Dhruv<br>Boghani</a></b><nav class="m u" id="nav" aria-label="Main"><a href="/"><span>Home</span><span>01</span></a><a href="../voice-avatar.html"><span>Sales avatar</span><span>02</span></a><a href="../admin-assistant.html"><span>Admin assistant</span><span>03</span></a><a href="../pipeline.html"><span>Pipeline</span><span>04</span></a><a href="../invoice-ai.html"><span>Invoice AI</span><span>05</span></a><a href="../voice-agent.html"><span>Voice agent</span><span>06</span></a><a href="../work.html"><span>Work & stack</span><span>07</span></a><a href="../blog.html" class="on" aria-current="page"><span>Blog</span><span>08</span></a><a href="../faq.html"><span>FAQ</span><span>09</span></a><a href="../experience.html"><span>Experience</span><span>10</span></a><a href="../contact.html"><span>Contact</span><span>11</span></a><div class="navprod"><span class="m u">My products</span><a href="https://grahavani.dhruvboghani.com/" target="_blank" rel="noopener"><span>Grahavani</span><span>&nearr;</span></a><a href="https://pulsewire.dhruvboghani.com/" target="_blank" rel="noopener"><span>PulseWire</span><span>&nearr;</span></a><a href="https://sathi.dhruvboghani.com/" target="_blank" rel="noopener"><span>Sathi</span><span>&nearr;</span></a></div></nav><div class="st m"><span><i class="dot"></i>All systems live</span><span style="color:var(--mute)">uptime <b id="up">00:00</b></span><span style="color:var(--mute)">open to AI / data work</span></div></aside>
+<main>
+<section class="rv in"><p class="m u"><a href="../blog.html">&larr; All posts</a></p><h1 class="ph1">Real-time voice barge-in detection and turn-taking in WebRTC</h1><p class="m u meta">2026-12-09 / 2 min read / voice-ai, webrtc, real-time</p><article class="post"><p>Nothing exposes a clunky voice bot faster than talking over the caller—or forcing the caller to wait silently while the bot finishes a 20-second monologue after they already said "Wait, I meant Tuesday." Natural human conversation relies on instant <strong>barge-in</strong> (interruption handling) and accurate <strong>turn-taking</strong>.</p>
+<p>Achieving this in production requires tight coordination between WebRTC audio transport, Voice Activity Detection (VAD), and streaming TTS cancellation.</p>
+<h2>Separating echo from real user speech</h2>
+<p>Before a voice agent can allow interruptions, it must distinguish between the caller's voice and its own synthesized audio playing through the caller's speaker:</p>
+<ul>
+<li><strong>Acoustic Echo Cancellation (AEC):</strong> Always enable WebRTC's built-in AEC (<code>echoCancellation: true</code>) in browser and mobile clients so outbound bot audio is subtracted from the microphone feed.</li>
+<li><strong>Lightweight neural VAD (Silero VAD):</strong> Run frame-level VAD (every 20–30ms) on the incoming audio stream inside your Pipecat or LiveKit worker. Wait for a short speech-onset threshold (e.g., 150–200ms of sustained speech) before triggering barge-in so brief coughs or background clicks do not cut off the bot.</li>
+</ul>
+<h2>Instant cancellation across the pipeline</h2>
+<p>The moment genuine barge-in is detected, every downstream stage must abort cleanly in under 50ms:</p>
+<p>1. <strong>Flush the outbound WebRTC audio buffer</strong> immediately so the caller hears silence right away. 2. <strong>Cancel the active TTS stream</strong> and <strong>abort the LLM token generation</strong> request to save compute and token spend. 3. <strong>Truncate the assistant's unsent transcript</strong> in conversation history to only the words actually spoken before interruption, keeping memory accurate.</p>
+<h2>Smart turn-taking beyond fixed silence timers</h2>
+<p>Waiting a fixed 800ms of silence after every user utterance feels sluggish—yet cutting off at 300ms interrupts callers mid-thought ("My account number is... uh... 4491").</p>
+<ul>
+<li><strong>Semantic endpointing:</strong> Pair VAD silence detection with a tiny fast classifier (or punctuation/prosody check) that predicts whether an utterance is syntactically complete (<code>"Yes, book it"</code> vs <code>"Let me check my..."</code>).</li>
+<li><strong>Dynamic timeout:</strong> Respond in ~250ms when the phrase is clearly complete, and extend patience to ~900ms when the caller pauses mid-clause.</li>
+</ul>
+<h2>Takeaway</h2>
+<p>Great voice AI feels effortless because turn-taking and interruptions happen at human speed. By pairing WebRTC echo cancellation, fast Silero VAD, instant pipeline cancellation, and semantic endpointing, voice agents hold fluid, natural conversations without talking over users.</p></article><p class="m u meta" style="margin-top:30px">Need help with AI, LLM or data engineering? <a href="../contact.html"><b>Get in touch</b></a></p></section><a class="nx pn" href="../blog.html"><span class="m u">More</span><b>All posts &rarr;</b></a>
+<footer class="m u">Designed and engineered by Dhruv Boghani / 2026 / Ahmedabad, Gujarat, India</footer>
+</main></div>
+<script src="../assets/common.js?v=7"></script></body></html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Semantic compression of conversational memory in voice bots</title>
+<meta name="description" content="Keep voice AI agents fast and coherent over long calls using rolling semantic memory compression, structured slot state, and turn pruning.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=10">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8829216905817441"
+     crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-8829216905817441">
+<script>try{if(sessionStorage.getItem("booted"))document.documentElement.classList.add("seen","booted")}catch(e){}</script>
+<!--seo-->
+<link rel="canonical" href="https://www.dhruvboghani.com/blog/semantic-compression-of-conversational-memory-in-voice-bots.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dhruv Boghani">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#ECEBE6">
+<meta property="og:site_name" content="Dhruv Boghani">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Semantic compression of conversational memory in voice bots">
+<meta property="og:description" content="Keep voice AI agents fast and coherent over long calls using rolling semantic memory compression, structured slot state, and turn pruning.">
+<meta property="og:url" content="https://www.dhruvboghani.com/blog/semantic-compression-of-conversational-memory-in-voice-bots.html">
+<meta property="og:image" content="https://www.dhruvboghani.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dhruv Boghani, AI/ML, data and full-stack engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Semantic compression of conversational memory in voice bots">
+<meta name="twitter:description" content="Keep voice AI agents fast and coherent over long calls using rolling semantic memory compression, structured slot state, and turn pruning.">
+<meta name="twitter:image" content="https://www.dhruvboghani.com/assets/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Semantic compression of conversational memory in voice bots", "description": "Keep voice AI agents fast and coherent over long calls using rolling semantic memory compression, structured slot state, and turn pruning.", "image": "https://www.dhruvboghani.com/assets/og-image.png", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Person", "@id": "https://www.dhruvboghani.com/#person", "name": "Dhruv Boghani", "url": "https://www.dhruvboghani.com/"}, "publisher": {"@type": "Person", "@id": "https://www.dhruvboghani.com/#person", "name": "Dhruv Boghani", "url": "https://www.dhruvboghani.com/"}, "mainEntityOfPage": "https://www.dhruvboghani.com/blog/semantic-compression-of-conversational-memory-in-voice-bots.html", "inLanguage": "en", "keywords": "voice-ai, memory, llm", "articleSection": "voice-ai", "wordCount": 344, "timeRequired": "PT2M", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ph1", ".post > p:first-of-type", ".post > h2:first-of-type"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.dhruvboghani.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.dhruvboghani.com/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Semantic compression of conversational memory in voice bots", "item": "https://www.dhruvboghani.com/blog/semantic-compression-of-conversational-memory-in-voice-bots.html"}]}]}</script>
+<!--/seo-->
+</head><body>
+<div id="boot" role="status" aria-live="polite" aria-label="Loading"><div class="boot-card"><p class="m u"><i class="dot"></i>Systems coming online</p><p class="boot-nm" aria-hidden="true"><span>Dhruv</span> <span>Boghani</span></p><div class="boot-track" aria-hidden="true"><i id="boot-fill"></i></div><p class="m u boot-stat"><span>Load</span><span><span id="boot-n">000</span>%</span></p></div></div>
+<div id="bar"></div>
+<aside class="prodbar" aria-label="My products"><span class="prodbar-l"><i class="dot"></i>My products</span><a href="https://grahavani.dhruvboghani.com/" target="_blank" rel="noopener"><b>Grahavani</b><span>Vedic astrology in 6 Indian languages</span><em>&nearr;</em></a><a href="https://pulsewire.dhruvboghani.com/" target="_blank" rel="noopener"><b>PulseWire</b><span>Real-time news &amp; market intelligence</span><em>&nearr;</em></a><a href="https://sathi.dhruvboghani.com/" target="_blank" rel="noopener"><b>Sathi</b><span>Daily India desk: gold, fuel, schemes</span><em>&nearr;</em></a></aside>
+<div class="app">
+<aside class="sb"><b><a href="/">Dhruv<br>Boghani</a></b><nav class="m u" id="nav" aria-label="Main"><a href="/"><span>Home</span><span>01</span></a><a href="../voice-avatar.html"><span>Sales avatar</span><span>02</span></a><a href="../admin-assistant.html"><span>Admin assistant</span><span>03</span></a><a href="../pipeline.html"><span>Pipeline</span><span>04</span></a><a href="../invoice-ai.html"><span>Invoice AI</span><span>05</span></a><a href="../voice-agent.html"><span>Voice agent</span><span>06</span></a><a href="../work.html"><span>Work & stack</span><span>07</span></a><a href="../blog.html" class="on" aria-current="page"><span>Blog</span><span>08</span></a><a href="../faq.html"><span>FAQ</span><span>09</span></a><a href="../experience.html"><span>Experience</span><span>10</span></a><a href="../contact.html"><span>Contact</span><span>11</span></a><div class="navprod"><span class="m u">My products</span><a href="https://grahavani.dhruvboghani.com/" target="_blank" rel="noopener"><span>Grahavani</span><span>&nearr;</span></a><a href="https://pulsewire.dhruvboghani.com/" target="_blank" rel="noopener"><span>PulseWire</span><span>&nearr;</span></a><a href="https://sathi.dhruvboghani.com/" target="_blank" rel="noopener"><span>Sathi</span><span>&nearr;</span></a></div></nav><div class="st m"><span><i class="dot"></i>All systems live</span><span style="color:var(--mute)">uptime <b id="up">00:00</b></span><span style="color:var(--mute)">open to AI / data work</span></div></aside>
+<main>
+<section class="rv in"><p class="m u"><a href="../blog.html">&larr; All posts</a></p><h1 class="ph1">Semantic compression of conversational memory in voice bots</h1><p class="m u meta">2026-12-06 / 2 min read / voice-ai, memory, llm</p><article class="post"><p>A voice AI sales or support call often runs 5 to 15 minutes—generating dozens of back-and-forth turns, filler acknowledgments, and corrected details. Sending the entire raw transcript on every turn inflates prompt tokens, slows down Time-to-First-Token (TTFT), and breaks the sub-500ms conversational rhythm users expect on the phone.</p>
+<p><strong>Semantic compression</strong> preserves what matters—user intent, verified facts, and open questions—while keeping the active LLM context small and fast.</p>
+<h2>Why naive sliding windows fail in voice calls</h2>
+<p>Simply keeping the "last 6 turns" loses critical facts shared at the start of the call (such as the caller's name, budget, or appointment preference). Conversely, keeping all turns pushes prefill latency past 1 second and distracts the model with stale small talk.</p>
+<h2>A three-tier voice memory architecture</h2>
+<p>Production voice agents split conversational memory into three compact layers:</p>
+<p>1. <strong>Structured slot state (JSON):</strong> Track confirmed entities (<code>caller_name</code>, <code>preferred_date</code>, <code>product_interest</code>, <code>objections</code>) as a tiny key-value state object updated incrementally. 2. <strong>Rolling semantic summary:</strong> Every 6–8 turns, an asynchronous background worker compresses older turns into a 3–5 bullet summary of decisions and context, never blocking the live audio loop. 3. <strong>Verbatim recent window:</strong> Keep only the last 3–4 raw user/assistant turns verbatim so the model maintains natural phrasing, tone, and immediate pronoun references.</p>
+<pre><code># Compact prompt payload sent on each real-time voice turn
+def build_voice_context(slots: dict, rolling_summary: str, recent_turns: list[dict]):
+    return [
+        {"role": "system", "content": VOICE_SYSTEM_PROMPT},
+        {
+            "role": "system",
+            "content": f"Confirmed facts: {slots}\nEarlier call summary: {rolling_summary}",
+        },
+        *recent_turns[-6:],  # Last 3 user+assistant exchanges verbatim
+    ]</code></pre>
+<h2>Keeping compression invisible to the caller</h2>
+<ul>
+<li><strong>Run summarization off the critical path:</strong> Trigger the summary update right after the assistant finishes speaking, using a fast lightweight model, so the next user turn experiences zero added delay.</li>
+<li><strong>Preserve numeric and ID precision:</strong> Never let a summarizer paraphrase phone numbers, order IDs, or dates—always keep exact values in the structured slot state.</li>
+</ul>
+<h2>Takeaway</h2>
+<p>Fast voice AI requires disciplined context budgets. By combining structured slot state, asynchronous rolling summaries, and a tight verbatim window, voice bots stay coherent across long calls while maintaining snappy, human-like response latency.</p></article><p class="m u meta" style="margin-top:30px">Need help with AI, LLM or data engineering? <a href="../contact.html"><b>Get in touch</b></a></p></section><a class="nx pn" href="../blog.html"><span class="m u">More</span><b>All posts &rarr;</b></a>
+<footer class="m u">Designed and engineered by Dhruv Boghani / 2026 / Ahmedabad, Gujarat, India</footer>
+</main></div>
+<script src="../assets/common.js?v=7"></script></body></html>

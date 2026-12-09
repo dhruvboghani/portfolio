@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Multimodal document parsing: VLMs vs OCR | Dhruv Boghani</title>
+<meta name="description" content="Comparing Vision-Language Models and traditional OCR pipelines for parsing complex PDFs, tables, invoices, and scanned forms in production.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=10">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8829216905817441"
+     crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-8829216905817441">
+<script>try{if(sessionStorage.getItem("booted"))document.documentElement.classList.add("seen","booted")}catch(e){}</script>
+<!--seo-->
+<link rel="canonical" href="https://www.dhruvboghani.com/blog/multimodal-document-understanding-vlm-vs-ocr.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dhruv Boghani">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#ECEBE6">
+<meta property="og:site_name" content="Dhruv Boghani">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Multimodal document parsing: VLMs vs OCR">
+<meta property="og:description" content="Comparing Vision-Language Models and traditional OCR pipelines for parsing complex PDFs, tables, invoices, and scanned forms in production.">
+<meta property="og:url" content="https://www.dhruvboghani.com/blog/multimodal-document-understanding-vlm-vs-ocr.html">
+<meta property="og:image" content="https://www.dhruvboghani.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dhruv Boghani, AI/ML, data and full-stack engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Multimodal document parsing: VLMs vs OCR">
+<meta name="twitter:description" content="Comparing Vision-Language Models and traditional OCR pipelines for parsing complex PDFs, tables, invoices, and scanned forms in production.">
+<meta name="twitter:image" content="https://www.dhruvboghani.com/assets/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Multimodal document parsing: VLMs vs OCR", "description": "Comparing Vision-Language Models and traditional OCR pipelines for parsing complex PDFs, tables, invoices, and scanned forms in production.", "image": "https://www.dhruvboghani.com/assets/og-image.png", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "author": {"@type": "Person", "@id": "https://www.dhruvboghani.com/#person", "name": "Dhruv Boghani", "url": "https://www.dhruvboghani.com/"}, "publisher": {"@type": "Person", "@id": "https://www.dhruvboghani.com/#person", "name": "Dhruv Boghani", "url": "https://www.dhruvboghani.com/"}, "mainEntityOfPage": "https://www.dhruvboghani.com/blog/multimodal-document-understanding-vlm-vs-ocr.html", "inLanguage": "en", "keywords": "document-ai, vlm, rag", "articleSection": "document-ai", "wordCount": 388, "timeRequired": "PT2M", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ph1", ".post > p:first-of-type", ".post > h2:first-of-type"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.dhruvboghani.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.dhruvboghani.com/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Multimodal document parsing: VLMs vs OCR", "item": "https://www.dhruvboghani.com/blog/multimodal-document-understanding-vlm-vs-ocr.html"}]}]}</script>
+<!--/seo-->
+</head><body>
+<div id="boot" role="status" aria-live="polite" aria-label="Loading"><div class="boot-card"><p class="m u"><i class="dot"></i>Systems coming online</p><p class="boot-nm" aria-hidden="true"><span>Dhruv</span> <span>Boghani</span></p><div class="boot-track" aria-hidden="true"><i id="boot-fill"></i></div><p class="m u boot-stat"><span>Load</span><span><span id="boot-n">000</span>%</span></p></div></div>
+<div id="bar"></div>
+<aside class="prodbar" aria-label="My products"><span class="prodbar-l"><i class="dot"></i>My products</span><a href="https://grahavani.dhruvboghani.com/" target="_blank" rel="noopener"><b>Grahavani</b><span>Vedic astrology in 6 Indian languages</span><em>&nearr;</em></a><a href="https://pulsewire.dhruvboghani.com/" target="_blank" rel="noopener"><b>PulseWire</b><span>Real-time news &amp; market intelligence</span><em>&nearr;</em></a><a href="https://sathi.dhruvboghani.com/" target="_blank" rel="noopener"><b>Sathi</b><span>Daily India desk: gold, fuel, schemes</span><em>&nearr;</em></a></aside>
+<div class="app">
+<aside class="sb"><b><a href="/">Dhruv<br>Boghani</a></b><nav class="m u" id="nav" aria-label="Main"><a href="/"><span>Home</span><span>01</span></a><a href="../voice-avatar.html"><span>Sales avatar</span><span>02</span></a><a href="../admin-assistant.html"><span>Admin assistant</span><span>03</span></a><a href="../pipeline.html"><span>Pipeline</span><span>04</span></a><a href="../invoice-ai.html"><span>Invoice AI</span><span>05</span></a><a href="../voice-agent.html"><span>Voice agent</span><span>06</span></a><a href="../work.html"><span>Work & stack</span><span>07</span></a><a href="../blog.html" class="on" aria-current="page"><span>Blog</span><span>08</span></a><a href="../faq.html"><span>FAQ</span><span>09</span></a><a href="../experience.html"><span>Experience</span><span>10</span></a><a href="../contact.html"><span>Contact</span><span>11</span></a><div class="navprod"><span class="m u">My products</span><a href="https://grahavani.dhruvboghani.com/" target="_blank" rel="noopener"><span>Grahavani</span><span>&nearr;</span></a><a href="https://pulsewire.dhruvboghani.com/" target="_blank" rel="noopener"><span>PulseWire</span><span>&nearr;</span></a><a href="https://sathi.dhruvboghani.com/" target="_blank" rel="noopener"><span>Sathi</span><span>&nearr;</span></a></div></nav><div class="st m"><span><i class="dot"></i>All systems live</span><span style="color:var(--mute)">uptime <b id="up">00:00</b></span><span style="color:var(--mute)">open to AI / data work</span></div></aside>
+<main>
+<section class="rv in"><p class="m u"><a href="../blog.html">&larr; All posts</a></p><h1 class="ph1">Multimodal document parsing: VLMs vs OCR</h1><p class="m u meta">2026-12-03 / 2 min read / document-ai, vlm, rag</p><article class="post"><p>Enterprise documents rarely look like clean plain-text articles. Invoices contain multi-column tax tables, insurance claims mix handwritten notes with checkboxes, and engineering manuals embed schematic diagrams beside dense footnotes. Traditional OCR pipelines extract raw characters, then struggle to reconstruct reading order and visual layout.</p>
+<p><strong>Vision-Language Models (VLMs)</strong> process rendered page images directly, unifying layout detection, text recognition, and semantic extraction in a single pass.</p>
+<h2>Where traditional OCR + heuristics break down</h2>
+<p>Classic document pipelines chain together multiple fragile stages—PDF text extraction, Tesseract/PaddleOCR, layout bounding-box classifiers, and regex post-processing:</p>
+<ul>
+<li><strong>Broken table structure:</strong> Merged cells, wrapped descriptions, and nested headers lose alignment when flattened into raw text lines.</li>
+<li><strong>Visual cues disappear:</strong> Checkboxes, stamps, strikethroughs, and highlighted totals carry critical meaning that pure text extractors miss.</li>
+<li><strong>Cascading errors:</strong> A small bounding-box mistake in stage one corrupts downstream entity extraction and RAG chunking.</li>
+</ul>
+<h2>How Vision-Language Models handle pages</h2>
+<p>Modern VLMs (such as Qwen2.5-VL, Gemini, Claude Vision, and specialized document models) encode page images into visual tokens alongside text instructions:</p>
+<ul>
+<li><strong>End-to-end structured output:</strong> Prompt the model to return a strict JSON schema (line items, HSN codes, tax totals, and confidence flags) directly from the page image.</li>
+<li><strong>Spatial reasoning:</strong> VLMs naturally understand column alignment, chart axes, and handwritten annotations without hand-crafted layout rules.</li>
+</ul>
+<pre><code># Hybrid router: fast text PDF parser first, VLM fallback for complex pages
+def parse_document_page(page_pdf, page_image):
+    if has_clean_digital_text(page_pdf) and not has_complex_tables(page_pdf):
+        return extract_digital_text(page_pdf)  # Sub-10ms, zero GPU cost
+
+    return vlm_client.extract_json(
+        image=page_image,
+        schema=InvoicePageSchema,
+        prompt="Extract all line items, tax rates, and totals accurately."
+    )</code></pre>
+<h2>The pragmatic production architecture: hybrid routing</h2>
+<p>Running a VLM on every page of a 500-page digital PDF is unnecessarily slow and expensive. Production Document AI platforms combine both worlds:</p>
+<ul>
+<li><strong>Fast path (digital text):</strong> Use PyMuPDF or <code>pdfplumber</code> for clean, single-column digital text pages.</li>
+<li><strong>VLM path (complex pages):</strong> Route scanned pages, dense financial tables, receipts, and charts to a VLM for Markdown or structured JSON extraction.</li>
+<li><strong>Cross-check arithmetic:</strong> For invoices and financial forms, always validate extracted line-item sums against subtotal and tax fields programmatically—flagging mismatches for human review.</li>
+</ul>
+<h2>Takeaway</h2>
+<p>OCR still excels on clean, high-volume plain text, while Vision-Language Models transform messy tables, scans, and visual forms from brittle regex nightmares into reliable structured data. Routing pages dynamically between fast digital extraction and VLM parsing gives you both high accuracy and controlled inference cost.</p></article><p class="m u meta" style="margin-top:30px">Need help with AI, LLM or data engineering? <a href="../contact.html"><b>Get in touch</b></a></p></section><a class="nx pn" href="../blog.html"><span class="m u">More</span><b>All posts &rarr;</b></a>
+<footer class="m u">Designed and engineered by Dhruv Boghani / 2026 / Ahmedabad, Gujarat, India</footer>
+</main></div>
+<script src="../assets/common.js?v=7"></script></body></html>
