@@ -8,14 +8,12 @@
       "config": {
         "includeFiles": [
           "assets/**",
-          "blog/**",
+          "lib/**",
           "*.html",
           "*.txt",
           "style.css",
           "favicon.ico",
           "inquiry.json",
-          "sitemap.xml",
-          "rss.xml",
           "BingSiteAuth.xml"
         ]
       }

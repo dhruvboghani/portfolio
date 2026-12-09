@@ -23,10 +23,24 @@ MODEL = env('CLAUDE_MODEL', 'claude-sonnet-5-5')
 DRAFT = (env('AUTO_DRAFT') or 'false').lower() == 'true'
 TOPICS, DONE = os.path.join(ROOT, 'content/topics.txt'), os.path.join(ROOT, 'content/topics_done.txt')
 POSTS = os.path.join(ROOT, 'content/posts')
+SUPA_URL = (env('SUPABASE_URL') or '').rstrip('/')
+SUPA_KEY = env('SUPABASE_SECRET_KEY') or env('SUPABASE_SERVICE_ROLE_KEY')
 # GitHub runners use UTC. A delayed cron can finish after midnight in India
 # while UTC is still the previous day, which skipped a new post.
 today = env('POST_DATE') or datetime.datetime.now(ZoneInfo('Asia/Kolkata')).date().isoformat()
-if any(f.startswith(today) for f in os.listdir(POSTS)):
+if SUPA_URL and SUPA_KEY:
+    req = urllib.request.Request(
+        f'{SUPA_URL}/rest/v1/blog_posts?select=slug&published_at=eq.{today}&limit=1',
+        headers={'apikey': SUPA_KEY, 'Authorization': f'Bearer {SUPA_KEY}'}
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15) as r:
+            if json.load(r):
+                print('A post for %s already exists in Supabase. Nothing to do.' % today)
+                sys.exit(0)
+    except urllib.error.HTTPError:
+        pass
+elif os.path.isdir(POSTS) and any(f.startswith(today) for f in os.listdir(POSTS)):
     print('A post for %s already exists. Nothing to do.' % today)
     sys.exit(0)
 lines = open(TOPICS, encoding='utf-8').read().split('\n')
@@ -74,8 +88,29 @@ fm = dict(l.split(':', 1) for l in m.group(1).split('\n') if ':' in l)
 title, desc, tags = fm.get('title', '').strip(), fm.get('description', '').strip(), fm.get('tags', '').strip()
 if not title or not desc or len(m.group(2).split()) < 400: sys.exit('Output too short or missing fields; topic kept for tomorrow.')
 slug = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')[:70]
-head = 'title: %s\ndescription: %s\ndate: %s\ntags: %s\n' % (title, desc, today, tags) + ('draft: true\n' if DRAFT else '')
-open(os.path.join(POSTS, '%s-%s.md' % (today, slug)), 'w', encoding='utf-8').write('---\n' + head + '---\n' + m.group(2).strip() + '\n')
+body_md = m.group(2).strip()
+tag_list = [t.strip() for t in tags.split(',') if t.strip()]
+if SUPA_URL and SUPA_KEY:
+    row = {
+        'slug': slug,
+        'title': title,
+        'description': desc,
+        'content_md': body_md,
+        'tags': tag_list,
+        'published_at': today,
+        'updated_at': today,
+        'reading_mins': max(1, round(len(body_md.split()) / 200)),
+        'draft': DRAFT,
+    }
+    post_json(
+        f'{SUPA_URL}/rest/v1/blog_posts?on_conflict=slug',
+        row,
+        {'apikey': SUPA_KEY, 'Authorization': f'Bearer {SUPA_KEY}', 'Prefer': 'resolution=merge-duplicates,return=minimal'}
+    )
+else:
+    os.makedirs(POSTS, exist_ok=True)
+    head = 'title: %s\ndescription: %s\ndate: %s\ntags: %s\n' % (title, desc, today, tags) + ('draft: true\n' if DRAFT else '')
+    open(os.path.join(POSTS, '%s-%s.md' % (today, slug)), 'w', encoding='utf-8').write('---\n' + head + '---\n' + body_md + '\n')
 rest = [l for l in lines if l.strip() != topic]
 open(TOPICS, 'w', encoding='utf-8').write('\n'.join(rest))
 open(DONE, 'a', encoding='utf-8').write(topic + '\n')

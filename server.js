@@ -2,6 +2,7 @@ const express = require('express');
 const fs = require('fs');
 const cors = require('cors');
 const path = require('path');
+const blogSsr = require('./lib/blog_ssr');
 
 const app = express();
 const PORT = 3000;
@@ -33,12 +34,80 @@ app.use((req, res, next) => {
     const q = req.originalUrl.indexOf('?');
     res.redirect(301, clean + (q >= 0 ? req.originalUrl.slice(q) : ''));
 });
-app.use(express.static(__dirname)); // Serve static files (css, js, images)
-
-// --- Serve HTML File ---
-app.get('/', (req, res) => {
-    res.sendFile(path.join(__dirname, 'index.html'));
+// --- Dynamic Blog, Sitemap, RSS, and LLMs.txt (Supabase-backed) ---
+app.get('/', async (req, res, next) => {
+    try {
+        const posts = await blogSsr.fetchPublishedPosts();
+        if (!posts) return res.sendFile(path.join(__dirname, 'index.html'));
+        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        return res.type('html').send(blogSsr.renderHomeWithLatest(posts));
+    } catch (err) {
+        console.error('Dynamic home error:', err.message);
+        return res.sendFile(path.join(__dirname, 'index.html'));
+    }
 });
+
+app.get('/blog.html', async (req, res, next) => {
+    try {
+        const posts = await blogSsr.fetchPublishedPosts();
+        if (!posts) return next();
+        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        return res.type('html').send(blogSsr.renderBlogIndexHtml(posts));
+    } catch (err) {
+        console.error('Dynamic blog index error:', err.message);
+        return next();
+    }
+});
+
+app.get('/blog/:slug.html', async (req, res, next) => {
+    try {
+        const post = await blogSsr.fetchPostBySlug(req.params.slug);
+        if (!post) return next();
+        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        return res.type('html').send(blogSsr.renderBlogPostHtml(post));
+    } catch (err) {
+        console.error('Dynamic blog post error:', err.message);
+        return next();
+    }
+});
+
+app.get('/sitemap.xml', async (req, res, next) => {
+    try {
+        const posts = await blogSsr.fetchPublishedPosts();
+        if (!posts) return next();
+        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        return res.type('application/xml').send(blogSsr.renderCompactSitemap(posts, 15));
+    } catch (err) {
+        console.error('Dynamic sitemap error:', err.message);
+        return next();
+    }
+});
+
+app.get('/rss.xml', async (req, res, next) => {
+    try {
+        const posts = await blogSsr.fetchPublishedPosts();
+        if (!posts) return next();
+        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        return res.type('application/rss+xml').send(blogSsr.renderRssXml(posts));
+    } catch (err) {
+        console.error('Dynamic rss error:', err.message);
+        return next();
+    }
+});
+
+app.get('/llms.txt', async (req, res, next) => {
+    try {
+        const posts = await blogSsr.fetchPublishedPosts();
+        if (!posts) return next();
+        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        return res.type('text/plain; charset=utf-8').send(blogSsr.renderLlmsTxt(posts));
+    } catch (err) {
+        console.error('Dynamic llms.txt error:', err.message);
+        return next();
+    }
+});
+
+app.use(express.static(__dirname)); // Serve static files (css, js, images)
 
 // Initialize JSON file if it doesn't exist (Only locally)
 if (!process.env.VERCEL && !fs.existsSync(DATA_FILE)) {
