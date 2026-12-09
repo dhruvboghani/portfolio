@@ -21,7 +21,7 @@
 ## Live Products
 - [Grahavani](https://grahavani.dhruvboghani.com/): Free Vedic astrology platform in 6 Indian languages with Janma Kundali, Guna Milan, and Panchang checked against the Swiss Ephemeris.
 - [PulseWire](https://pulsewire.dhruvboghani.com/): Real-time global newsroom delivering breaking world news, live cricket scores, and financial market intelligence.
-- [Rankdesk](https://rankdesk.dhruvboghani.com/): Free 24-point SEO audit toolkit with Google PageSpeed, Core Web Vitals, and JSON-LD schema, robots.txt, and sitemap generators.
+- [Sathi](https://sathi.dhruvboghani.com/): Daily India desk for state gold and fuel rates, government scheme eligibility, and automated citizen paperwork in English, Gujarati, and Hindi.
 
 ## Interactive Engineering Demos
 - [AI Sales Avatar](https://www.dhruvboghani.com/voice-avatar.html): 3D talking avatar capturing leads and booking meetings.
@@ -30,7 +30,15 @@
 - [Invoice AI Intelligence](https://www.dhruvboghani.com/invoice-ai.html): Document AI parsing, matching, and anomaly detection.
 - [Voice AI Calling Bot](https://www.dhruvboghani.com/voice-agent.html): Sub-500ms conversational phone agent for inbound/outbound calls.
 
-## Engineering Blog Directory (60 Guides)
+## Engineering Blog Directory (68 Guides)
+- [Real-time voice barge-in detection and turn-taking in WebRTC](https://www.dhruvboghani.com/blog/real-time-voice-barge-in-detection-and-turn-taking-in-webrtc.html): Build natural, interruptible voice AI agents over WebRTC using Silero VAD, echo cancellation, and semantic turn-taking detection. (2026-12-09)
+- [Row-level security in PostgreSQL and pgvector](https://www.dhruvboghani.com/blog/row-level-security-and-tenant-isolation-in-postgresql-and-pgvector.html): Enforce ironclad multi-tenant data and vector search isolation in SaaS apps using PostgreSQL Row-Level Security (RLS) and pgvector HNSW indexes. (2026-12-08)
+- [Hybrid cloud deployment patterns for low-latency AI inference](https://www.dhruvboghani.com/blog/hybrid-cloud-deployment-patterns-for-low-latency-ai-inference.html): Architecture patterns for hybrid cloud AI inference: routing sensitive or low-latency workloads to local GPUs while bursting overflow traffic to cloud APIs. (2026-12-07)
+- [Semantic compression of conversational memory in voice bots](https://www.dhruvboghani.com/blog/semantic-compression-of-conversational-memory-in-voice-bots.html): Keep voice AI agents fast and coherent over long calls using rolling semantic memory compression, structured slot state, and turn pruning. (2026-12-06)
+- [Agentic tool calling with OpenAPI specs and validation](https://www.dhruvboghani.com/blog/agentic-tool-calling-with-openapi-specs-and-validation.html): How to connect AI agents to real enterprise APIs safely using OpenAPI specs, strict JSON Schema validation, and RBAC permission guards. (2026-12-05)
+- [Zero-downtime database migrations with Debezium and Kafka](https://www.dhruvboghani.com/blog/zero-downtime-database-migrations-with-debezium-and-kafka.html): How to migrate live production databases with zero downtime using Debezium Change Data Capture, Kafka dual-streaming, and shadow validation. (2026-12-04)
+- [Multimodal document parsing: VLMs vs OCR](https://www.dhruvboghani.com/blog/multimodal-document-understanding-vlm-vs-ocr.html): Comparing Vision-Language Models and traditional OCR pipelines for parsing complex PDFs, tables, invoices, and scanned forms in production. (2026-12-03)
+- [Stateful stream joins in Apache Flink](https://www.dhruvboghani.com/blog/stateful-stream-joins-in-apache-flink.html): How stateful stream joins work in Apache Flink: interval joins, windowed joins, RocksDB state TTL, and handling late-arriving events reliably. (2026-12-02)
 - [Prompt caching patterns in frontier LLM architectures](https://www.dhruvboghani.com/blog/prompt-caching-patterns-in-frontier-llm-architectures.html): Cut LLM API costs by up to 90% and reduce Time-to-First-Token using prefix prompt caching, KV-cache reuse, and stable prompt ordering. (2026-12-01)
 - [Nessie catalog versioning and zero-copy branching](https://www.dhruvboghani.com/blog/nessie-catalog-versioning-and-zero-copy-branching.html): How Project Nessie brings Git-like branches, tags, and multi-table atomic commits to Apache Iceberg data lakehouses without copying data. (2026-11-30)
 - [Speculative decoding for ultra-low latency LLM generation](https://www.dhruvboghani.com/blog/speculative-decoding-for-ultra-low-latency-llm-generation.html): How speculative decoding cuts LLM generation latency by 2x to 3x without altering output quality using draft models and parallel token verification. (2026-11-29)

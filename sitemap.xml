@@ -2,69 +2,117 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.dhruvboghani.com/admin-assistant.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.dhruvboghani.com/blog.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.dhruvboghani.com/contact.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dhruvboghani.com/experience.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dhruvboghani.com/faq.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.dhruvboghani.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.dhruvboghani.com/invoice-ai.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.dhruvboghani.com/pipeline.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.dhruvboghani.com/voice-agent.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.dhruvboghani.com/voice-avatar.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.dhruvboghani.com/work.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.dhruvboghani.com/blog/real-time-voice-barge-in-detection-and-turn-taking-in-webrtc.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.dhruvboghani.com/blog/row-level-security-and-tenant-isolation-in-postgresql-and-pgvector.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.dhruvboghani.com/blog/hybrid-cloud-deployment-patterns-for-low-latency-ai-inference.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.dhruvboghani.com/blog/semantic-compression-of-conversational-memory-in-voice-bots.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.dhruvboghani.com/blog/agentic-tool-calling-with-openapi-specs-and-validation.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.dhruvboghani.com/blog/zero-downtime-database-migrations-with-debezium-and-kafka.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.dhruvboghani.com/blog/multimodal-document-understanding-vlm-vs-ocr.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.dhruvboghani.com/blog/stateful-stream-joins-in-apache-flink.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.dhruvboghani.com/blog/prompt-caching-patterns-in-frontier-llm-architectures.html</loc>

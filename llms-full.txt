@@ -33,7 +33,7 @@ Dhruv Boghani is a Senior Full Stack, AI & Data Platform Engineer with 5+ years 
 ## Products Shipped
 1. Grahavani (https://grahavani.dhruvboghani.com/): Free multilingual Vedic astrology platform in English, Hindi, Gujarati, Tamil, Telugu, and Kannada. Accurate Janma Kundali calculated via astronomical algorithms verified against the Swiss Ephemeris within one arc-minute precision.
 2. PulseWire (https://pulsewire.dhruvboghani.com/): Real-time global newsroom delivering breaking world news, live cricket scores, financial markets (Sensex, Nifty, Crypto), and verified editorial intelligence.
-3. Rankdesk (https://rankdesk.dhruvboghani.com/): Free comprehensive 24-point SEO auditing platform with Google PageSpeed API, Core Web Vitals diagnostics, and instant schema/robots/sitemap generators.
+3. Sathi (https://sathi.dhruvboghani.com/): Daily India desk offering state-by-state gold and fuel rates, government scheme eligibility matching, and citizen paperwork drafting in English, Gujarati, and Hindi.
 
 ## Frequently Asked Questions (FAQ)
 ### Q: What do you build?
@@ -55,7 +55,7 @@ A: Yes. I design streaming pipelines and lakehouses with Redpanda, Flink, Iceber
 A: Yes. I have delivered multi-tenant platforms with role-based access, microservices, API gateways and observability.
 
 ### Q: Do you have live products I can try?
-A: Yes. I have launched three live platforms: Grahavani (Vedic astrology in six Indian languages with Swiss Ephemeris calculations), PulseWire (a real-time global newsroom and market intelligence PWA), and Rankdesk (a free 24-point SEO audit toolkit).
+A: Yes. I have launched three live platforms: Grahavani (Vedic astrology in six Indian languages with Swiss Ephemeris calculations), PulseWire (a real-time global newsroom and market intelligence PWA), and Sathi (a multilingual daily India desk for state gold and fuel rates, government schemes, and citizen paperwork).
 
 ### Q: How do I start a project with you?
 A: Send an email or WhatsApp message through the Contact page with a short description of what you need. We can then discuss scope, timeline and next steps.
@@ -63,7 +63,55 @@ A: Send an email or WhatsApp message through the Contact page with a short descr
 ### Q: Where are you based?
 A: I am based in Ahmedabad, Gujarat, India.
 
-## Technical Articles & Guides (60 Published)
+## Technical Articles & Guides (68 Published)
+### Real-time voice barge-in detection and turn-taking in WebRTC
+- URL: https://www.dhruvboghani.com/blog/real-time-voice-barge-in-detection-and-turn-taking-in-webrtc.html
+- Date: 2026-12-09
+- Description: Build natural, interruptible voice AI agents over WebRTC using Silero VAD, echo cancellation, and semantic turn-taking detection.
+- Keywords: voice-ai, webrtc, real-time
+
+### Row-level security in PostgreSQL and pgvector
+- URL: https://www.dhruvboghani.com/blog/row-level-security-and-tenant-isolation-in-postgresql-and-pgvector.html
+- Date: 2026-12-08
+- Description: Enforce ironclad multi-tenant data and vector search isolation in SaaS apps using PostgreSQL Row-Level Security (RLS) and pgvector HNSW indexes.
+- Keywords: postgresql, pgvector, multi-tenant
+
+### Hybrid cloud deployment patterns for low-latency AI inference
+- URL: https://www.dhruvboghani.com/blog/hybrid-cloud-deployment-patterns-for-low-latency-ai-inference.html
+- Date: 2026-12-07
+- Description: Architecture patterns for hybrid cloud AI inference: routing sensitive or low-latency workloads to local GPUs while bursting overflow traffic to cloud APIs.
+- Keywords: infrastructure, inference, architecture
+
+### Semantic compression of conversational memory in voice bots
+- URL: https://www.dhruvboghani.com/blog/semantic-compression-of-conversational-memory-in-voice-bots.html
+- Date: 2026-12-06
+- Description: Keep voice AI agents fast and coherent over long calls using rolling semantic memory compression, structured slot state, and turn pruning.
+- Keywords: voice-ai, memory, llm
+
+### Agentic tool calling with OpenAPI specs and validation
+- URL: https://www.dhruvboghani.com/blog/agentic-tool-calling-with-openapi-specs-and-validation.html
+- Date: 2026-12-05
+- Description: How to connect AI agents to real enterprise APIs safely using OpenAPI specs, strict JSON Schema validation, and RBAC permission guards.
+- Keywords: ai-agents, openapi, tool-calling
+
+### Zero-downtime database migrations with Debezium and Kafka
+- URL: https://www.dhruvboghani.com/blog/zero-downtime-database-migrations-with-debezium-and-kafka.html
+- Date: 2026-12-04
+- Description: How to migrate live production databases with zero downtime using Debezium Change Data Capture, Kafka dual-streaming, and shadow validation.
+- Keywords: cdc, debezium, kafka
+
+### Multimodal document parsing: VLMs vs OCR
+- URL: https://www.dhruvboghani.com/blog/multimodal-document-understanding-vlm-vs-ocr.html
+- Date: 2026-12-03
+- Description: Comparing Vision-Language Models and traditional OCR pipelines for parsing complex PDFs, tables, invoices, and scanned forms in production.
+- Keywords: document-ai, vlm, rag
+
+### Stateful stream joins in Apache Flink
+- URL: https://www.dhruvboghani.com/blog/stateful-stream-joins-in-apache-flink.html
+- Date: 2026-12-02
+- Description: How stateful stream joins work in Apache Flink: interval joins, windowed joins, RocksDB state TTL, and handling late-arriving events reliably.
+- Keywords: flink, streaming, data-engineering
+
 ### Prompt caching patterns in frontier LLM architectures
 - URL: https://www.dhruvboghani.com/blog/prompt-caching-patterns-in-frontier-llm-architectures.html
 - Date: 2026-12-01

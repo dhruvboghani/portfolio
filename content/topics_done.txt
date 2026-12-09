@@ -56,3 +56,11 @@ Continuous evaluation of RAG systems in production
 Speculative decoding for ultra-low latency LLM generation
 Nessie catalog versioning and zero-copy branching
 Prompt caching patterns in frontier LLM architectures
+Stateful stream joins in Apache Flink
+Multimodal document understanding: Vision-Language Models vs OCR
+Zero-downtime database migrations with Debezium and Kafka
+Agentic tool calling with OpenAPI specs and validation
+Semantic compression of conversational memory in voice bots
+Hybrid cloud deployment patterns for low-latency AI inference
+Row-level security and tenant isolation in PostgreSQL and pgvector
+Real-time voice barge-in detection and turn-taking in WebRTC
