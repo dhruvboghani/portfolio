@@ -215,9 +215,9 @@ WEBSITE = {
 
 GRAHAVANI_APP = {
     '@type': 'WebApplication',
-    '@id': 'https://grahavani.dhruvboghani.com/#app',
+    '@id': 'https://grahavanii.com/#app',
     'name': 'Grahavani',
-    'url': 'https://grahavani.dhruvboghani.com/',
+    'url': 'https://grahavanii.com/',
     'applicationCategory': 'LifestyleApplication',
     'operatingSystem': 'All, Web, Android',
     'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'INR'},
@@ -257,7 +257,7 @@ LD['work.html'] = {
     'mainEntity': {
         '@type': 'ItemList',
         'itemListElement': [
-            {'@type': 'ListItem', 'position': 1, 'name': 'Grahavani: Vedic Astrology', 'url': 'https://grahavani.dhruvboghani.com/'},
+            {'@type': 'ListItem', 'position': 1, 'name': 'Grahavani: Vedic Astrology', 'url': 'https://grahavanii.com/'},
             {'@type': 'ListItem', 'position': 2, 'name': 'PulseWire: Live Newsroom', 'url': 'https://pulsewire.dhruvboghani.com/'},
             {'@type': 'ListItem', 'position': 3, 'name': 'Sathi: Daily India Desk', 'url': 'https://sathi.dhruvboghani.com/'},
             {'@type': 'ListItem', 'position': 4, 'name': 'Real-Time Data Lakehouse', 'url': SITE_URL + '/pipeline.html'},
@@ -456,7 +456,7 @@ llms_txt = (
     "- **Real-Time Data Platforms:** Apache Kafka, Redpanda, Apache Flink stateful processing, Apache Iceberg lakehouses, Trino distributed SQL, Nessie catalog, Change Data Capture (CDC).\n"
     "- **Full Stack Development:** Python (FastAPI, Django), Node.js, Angular, React, Vue, PostgreSQL, Docker, GitHub Actions CI/CD.\n\n"
     "## Live Products\n"
-    "- [Grahavani](https://grahavani.dhruvboghani.com/): Free Vedic astrology platform in 6 Indian languages with Janma Kundali, Guna Milan, and Panchang checked against the Swiss Ephemeris.\n"
+    "- [Grahavani](https://grahavanii.com/): Free Vedic astrology platform in 6 Indian languages with Janma Kundali, Guna Milan, and Panchang checked against the Swiss Ephemeris.\n"
     "- [PulseWire](https://pulsewire.dhruvboghani.com/): Real-time global newsroom delivering breaking world news, live cricket scores, and financial market intelligence.\n"
     "- [Sathi](https://sathi.dhruvboghani.com/): Daily India desk for state gold and fuel rates, government scheme eligibility, and automated citizen paperwork in English, Gujarati, and Hindi.\n\n"
     "## Interactive Engineering Demos\n"
@@ -499,7 +499,7 @@ llms_full_txt = (
     "- Invoice AI: Complex multi-page PDF document parsing, HSN code validation, and tax variance detection.\n"
     "- Vector similarity: pgvector and Pinecone embedding search to reconcile discrepancies between purchase order lines and supplier invoice descriptions.\n\n"
     "## Products Shipped\n"
-    "1. Grahavani (https://grahavani.dhruvboghani.com/): Free multilingual Vedic astrology platform in English, Hindi, Gujarati, Tamil, Telugu, and Kannada. Accurate Janma Kundali calculated via astronomical algorithms verified against the Swiss Ephemeris within one arc-minute precision.\n"
+    "1. Grahavani (https://grahavanii.com/): Free multilingual Vedic astrology platform in English, Hindi, Gujarati, Tamil, Telugu, and Kannada. Accurate Janma Kundali calculated via astronomical algorithms verified against the Swiss Ephemeris within one arc-minute precision.\n"
     "2. PulseWire (https://pulsewire.dhruvboghani.com/): Real-time global newsroom delivering breaking world news, live cricket scores, financial markets (Sensex, Nifty, Crypto), and verified editorial intelligence.\n"
     "3. Sathi (https://sathi.dhruvboghani.com/): Daily India desk offering state-by-state gold and fuel rates, government scheme eligibility matching, and citizen paperwork drafting in English, Gujarati, and Hindi.\n\n"
     "## Frequently Asked Questions (FAQ)\n"

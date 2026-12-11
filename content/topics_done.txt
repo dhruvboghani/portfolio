@@ -64,3 +64,5 @@ Semantic compression of conversational memory in voice bots
 Hybrid cloud deployment patterns for low-latency AI inference
 Row-level security and tenant isolation in PostgreSQL and pgvector
 Real-time voice barge-in detection and turn-taking in WebRTC
+Model Context Protocol (MCP) for enterprise AI tool integration
+Query federation and performance tuning in Trino lakehouses
