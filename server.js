@@ -61,10 +61,12 @@ app.get('/blog.html', async (req, res, next) => {
 
 app.get('/blog/:slug.html', async (req, res, next) => {
     try {
-        const post = await blogSsr.fetchPostBySlug(req.params.slug);
+        const posts = await blogSsr.fetchPublishedPosts();
+        if (!posts) return next();
+        const post = posts.find((p) => p.slug === req.params.slug);
         if (!post) return next();
         res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
-        return res.type('html').send(blogSsr.renderBlogPostHtml(post));
+        return res.type('html').send(blogSsr.renderBlogPostHtml(post, posts));
     } catch (err) {
         console.error('Dynamic blog post error:', err.message);
         return next();
